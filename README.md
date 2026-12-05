@@ -2,14 +2,14 @@
 
 The player site for *The Winter We Borrowed*. It uses plain HTML, CSS, and JavaScript. The GitHub Pages publishing source is the root of `main`.
 
-## Add premade sheets
+## Update premade sheets
 
-Upload the finished PDFs to the `characters` folder and commit them to `main`. Use these names so the download buttons appear automatically.
+Replace the relevant PDF in the `characters` folder and commit it to `main`. The download links use these filenames.
 
 | Character | Filename |
 | --- | --- |
-| Jeremiah Applegate | `jeremiah.pdf` |
-| Kai Yamanaka | `kai.pdf` |
+| Jeremiah | `jeremiah.pdf` |
+| Kai | `kai.pdf` |
 | Milo | `milo.pdf` |
 | Aldric | `aldric.pdf` |
 

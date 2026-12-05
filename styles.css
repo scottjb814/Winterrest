@@ -77,9 +77,15 @@ h1 { font-size: clamp(3.6rem, 9vw, 8.2rem); line-height: .91; letter-spacing: -.
 
 .characters { padding-block: clamp(3rem, 7vw, 6rem); }
 .characters > div:first-child p { max-width: 65ch; margin: .8rem 0 2rem; }
-.sheet-note { margin-block: .35rem 1.15rem; }
 .roster { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
-.character { padding: 1.05rem 1.25rem 1.2rem; border: 1px solid var(--rule); }
+.character {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+  align-items: center;
+  border: 1px solid var(--rule);
+}
+.character img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+.character-copy { padding: 1.05rem clamp(.8rem, 2vw, 1.25rem) 1.2rem; }
 .character h4 { margin-bottom: .4rem; }
 .role { color: var(--green); font-size: .78rem; font-weight: 750; letter-spacing: .045em; margin-bottom: .4rem; }
 .sheet-link { display: inline-block; color: var(--green); font-weight: 750; text-underline-offset: .22em; }
@@ -93,6 +99,7 @@ footer { font-size: .9rem; }
 
 @media (max-width: 740px) {
   .pre-read { grid-template-columns: 1fr; row-gap: 1.15rem; }
+  .roster { grid-template-columns: 1fr; }
   .portraits { grid-template-columns: 1fr; max-width: 35rem; }
   .portrait { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); }
   .portrait img { height: 100%; min-height: 11rem; aspect-ratio: auto; }
@@ -109,7 +116,7 @@ footer { font-size: .9rem; }
     background-position: 67% center;
   }
   h1 { font-size: clamp(2.8rem, 11.7vw, 3.6rem); }
-  .roster, .custom { grid-template-columns: 1fr; }
+  .custom { grid-template-columns: 1fr; }
   .portrait-copy { padding-inline: .8rem; }
   .portrait h3 { font-size: 1.35rem; }
   .portrait p { font-size: .9rem; }
