@@ -1,0 +1,103 @@
+:root {
+  color-scheme: light;
+  --forest: #192923;
+  --ink: #292a22;
+  --green: #355446;
+  --paper: #fbf6e9;
+  --panel: #f2e9d7;
+  --gold: #f6cd86;
+  --rule: #cfc1a6;
+  --heading: Georgia, "Times New Roman", serif;
+  --body: system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 1rem/1.64 var(--body); }
+[hidden] { display: none !important; }
+h1, h2, h3, h4 { margin: 0; font: 400 1rem/1.12 var(--heading); }
+h2 { font-size: clamp(2.2rem, 5vw, 3.9rem); letter-spacing: -.045em; }
+h3 { font-size: 1.65rem; }
+h4 { font-size: 1.45rem; }
+p { margin: 0 0 1em; }
+p:last-child { margin-bottom: 0; }
+a { color: inherit; }
+a:focus-visible { outline: 3px solid #b25b22; outline-offset: 5px; }
+.masthead a:focus-visible, .hero a:focus-visible { outline-color: var(--gold); }
+.wrap { width: min(72rem, 100% - 3rem); margin-inline: auto; }
+.skip { position: absolute; top: .6rem; left: .6rem; z-index: 2; padding: .65rem; background: var(--paper); transform: translateY(-160%); }
+.skip:focus { transform: none; }
+.masthead { background: var(--forest); color: var(--paper); }
+.nav-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 4.25rem; }
+.wordmark { font: 1.28rem var(--heading); letter-spacing: .12em; text-transform: uppercase; color: var(--gold); }
+.nav-row a { text-decoration: none; }
+.nav-row a:hover { text-decoration: underline; text-underline-offset: .3em; }
+nav { display: flex; flex-wrap: wrap; gap: clamp(.65rem, 3vw, 2.4rem); font-size: .9rem; }
+nav a { padding-block: .45rem; }
+
+.hero {
+  background:
+    linear-gradient(90deg, rgba(19,28,25,.97), rgba(24,31,27,.82) 28%, rgba(23,27,25,.45) 58%, rgba(23,27,25,.09) 100%),
+    #463c33 url("assets/winterrest.webp") center 54% / cover no-repeat;
+  color: #fff6e5;
+  border-bottom: 4px solid #bc8d53;
+}
+.hero-content { padding-block: clamp(5rem, 12vw, 10rem) clamp(4rem, 10vw, 8rem); }
+.eyebrow { color: var(--green); font-weight: 750; font-size: .75rem; letter-spacing: .17em; text-transform: uppercase; }
+.hero .eyebrow { color: var(--gold); }
+h1 { font-size: clamp(3.6rem, 9vw, 8.2rem); line-height: .91; letter-spacing: -.064em; }
+.hero-subtitle { margin: 1.55rem 0; max-width: 29ch; font-size: clamp(1rem, 2.2vw, 1.25rem); }
+.button { display: inline-flex; align-items: center; gap: 1rem; padding: .7rem 1.1rem; background: var(--gold); color: #28251d; font-weight: 750; text-decoration: none; }
+.button:hover { background: #ffe3b0; }
+
+.pre-read { display: grid; grid-template-columns: 1fr 1.12fr; column-gap: clamp(1rem, 7vw, 7rem); padding-block: clamp(3rem, 7vw, 6rem); }
+.pre-read-copy { max-width: 59ch; }
+.prompt { border-inline-start: 3px solid #a16c3d; padding-inline-start: 1rem; margin-top: 1.4rem; }
+.prompt strong { display: block; color: var(--green); }
+.people { background: var(--panel); border-block: 1px solid var(--rule); padding-block: clamp(3rem, 6.5vw, 5.5rem); }
+.portraits { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 1.8rem); margin-top: 1.75rem; }
+.portrait { margin: 0; border: 1px solid var(--rule); background: var(--paper); }
+.portrait img { display: block; width: 100%; aspect-ratio: 1.08; object-fit: cover; object-position: 50% 32%; }
+.portrait-copy { padding: 1rem 1.1rem 1.25rem; }
+.portrait h3 { margin-bottom: .48rem; }
+.portrait p { font-size: .97rem; }
+
+.characters { padding-block: clamp(3rem, 7vw, 6rem); }
+.characters > div:first-child p { max-width: 65ch; margin: .8rem 0 2rem; }
+.sheet-note { margin-block: .35rem 1.15rem; }
+.roster { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; margin-top: 1rem; }
+.character { padding: 1.05rem 1.25rem 1.2rem; border: 1px solid var(--rule); }
+.character h4 { margin-bottom: .4rem; }
+.role { color: var(--green); font-size: .78rem; font-weight: 750; letter-spacing: .045em; margin-bottom: .4rem; }
+.sheet-link { display: inline-block; color: var(--green); font-weight: 750; text-underline-offset: .22em; }
+.sheet-link:hover { color: #783e1b; }
+.custom { display: grid; grid-template-columns: minmax(12rem, .55fr) 1fr; gap: .75rem 1.5rem; border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 1.4rem; }
+footer { font-size: .9rem; }
+
+@media (max-width: 740px) {
+  .pre-read { grid-template-columns: 1fr; row-gap: 1.15rem; }
+  .portraits { grid-template-columns: 1fr; max-width: 35rem; }
+  .portrait { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1fr); }
+  .portrait img { height: 100%; min-height: 11rem; aspect-ratio: auto; }
+  .portrait-copy { align-self: center; }
+}
+
+@media (max-width: 480px) {
+  .wrap { width: calc(100% - 2rem); }
+  header .nav-row { flex-direction: column; align-items: flex-start; gap: .15rem; padding-block: .65rem; }
+  .hero {
+    background-image:
+      linear-gradient(90deg, rgba(19,28,25,.93), rgba(24,31,27,.64) 65%, rgba(23,27,25,.21)),
+      url("assets/winterrest.webp");
+    background-position: 67% center;
+  }
+  h1 { font-size: clamp(2.8rem, 11.7vw, 3.6rem); }
+  .roster, .custom { grid-template-columns: 1fr; }
+  .portrait-copy { padding-inline: .8rem; }
+  .portrait h3 { font-size: 1.35rem; }
+  .portrait p { font-size: .9rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
